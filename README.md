@@ -51,3 +51,7 @@ npm run build
 ## デプロイ
 
 詳細は [DEPLOYMENT.md](./DEPLOYMENT.md) を参照してください。
+
+## 機能要件
+
+画面ごとの操作、保存データ、エラー時の挙動、MVP範囲は [FUNCTIONAL_SPEC.md](./FUNCTIONAL_SPEC.md) にまとめています。
